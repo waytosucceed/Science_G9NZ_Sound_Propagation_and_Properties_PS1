@@ -1,0 +1,83 @@
+{
+  "heading": "G9NZ_Sound: Propagation and Properties",
+  "topics": [
+    {
+      "heading": "Sound: Propagation and Properties",
+      "questions": [
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": ["Can astronauts hear or talk to each other directly in space? Justify your answer."],
+          "text_area": "",
+          "answer": ["No, astronauts cannot hear or talk to each other directly in space.<br>This is because space is a vacuum and has no medium (like air) for sound waves to travel. Sound is a mechanical wave and requires particles to transmit vibrations. "]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": [" Describe why sound is able to travel over longer distances in water than in air."],
+          "text_area": "",
+          "answer": ["Sound can travel over longer distances in water because the particles in water are much closer together than in air. This close arrangement allows vibrations to be transferred more quickly and effectively from one particle to another. As a result, sound travels faster and can reach farther distances in water compared to air."]
+        },
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": ["Two oscilloscope graphs, A and B, represent human voices. Which graph is most likely to be a male voice? Give a reason for your answer.<br><img width='35%' src='./assests/images/1.png'>"],
+          "text_area": "",
+          "answer": ["Graph B is a male voice because it has fewer waves than graph A. This means it has a lower frequency. Since pitch depends on frequency, a lower frequency produces a deeper (low-pitched) sound. Male voices are generally deeper, so graph B represents a male voice."]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 3,
+          "question": ["The sound produced by a thunderstorm is heard 10 seconds after the lightning is seen. Calculate the approximate distance of the thundercloud. (Speed of sound = 340 m/s)<br>Given:<br>Time = ______sec<br>Speed of sound = ______m/s<br><br>Formula: <br>Speed = ",{ "fraction": { "numerator": "______", "denominator": "______" } },"<br>So, distance = ______ x ______<br><br>Calculation:<br>Distance = ______x ______<br>                       <br>Final answer = ______ m"],
+          "input": ["","","","","","","","","","","",""],
+          "answer": ["10","340","distance","time","speed","time period","340","10","3400"]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+          "question": ["Explain how sound travels through solids, liquids, and gases. Give suitable examples for each medium."],
+          "text_area": "",
+          "answer": ["Sound travels through a medium by the vibration of particles. These vibrations pass from one particle to the next, transferring energy in the form of a longitudinal wave.<br><br><b>In solids:</b> Particles in solids are tightly packed and strongly bonded, so vibrations are transferred very quickly. This makes sound travel fastest in solids.<br><b>Example:</b> If you tap one end of a long metal rod, a person holding the other end to their ear can hear the sound clearly because it travels efficiently through the solid.<br><br><b>In liquids:</b> Particles in liquids are less tightly packed than in solids, so sound travels slower than in solids but faster than in gases. The particles can still pass vibrations effectively.<br><b>Example:</b> Sound can travel through water, which is why whales and dolphins can communicate underwater.<br><br><b>In gases:</b> Particles in gases are far apart and have weaker interactions, so sound travels slowest in gases. The vibrations take more time to pass from one particle to another.<br><b>Example:</b> We hear sound in air, but it travels slower compared to solids and liquids.<br>The speed of sound depends on how closely packed the particles are- fastest in solids, slower in liquids, and slowest in gases."]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 3,
+          "question": "Fore oscilloscope graphs shown below.<br><img width='35%' src='./assests/images/2.png'> <br>Identify which graph(s) represent the following. There may be more than one correct answer for each:<br><br>The loudest sound: ______<br>The quietest sound: ______<br>The highest pitch: ______<br>The lowest pitch: ______",
+          "input": ["","","",""],
+          "answer": ["A and B","C and D","A and D","B and C"]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+          "question": ["A student uses a sound wave generator and an oscilloscope to produce the graphs shown below.<br><img width='35%' src='./assests/images/3.png'><br>Identify which graph shows:<br>The lowest pitch note: ______<br>The highest pitch note: ______<br>The quietest note: ______<br>The loudest note: ______"],
+          "input": ["","","",""],
+          "answer": ["A and B","C","D","A"]
+        },
+        {
+          "questionNo": 8,
+          "section": "short",
+          "marks": 3,
+          "question": ["Sound is caused by ______. These can pass through ______, ______ and ______ but not through a ______.<br><br><i><b>Hint:</b> vacuum, liquids, gases, solids, vibrations</i>"],
+          "input": ["","","","",""],
+          "answer": ["vibrations","solids","liquids","gases"," vacuum"],
+          "unorderIndecis": [1,2,3]
+        },
+        {
+          "questionNo": 9,
+          "section": "long",
+          "marks": 5,
+          "question": [" Name the device used to visualise sound waves. How does it represent sound waves? Also, explain how loudness and pitch can be determined from the graph."],
+          "text_area": "",
+          "answer": ["The device used to visualise sound waves is an oscilloscope.<br>An oscilloscope displays sound waves as a graph, which helps us understand their properties. In this graph:<br>The horizontal axis (x-axis) represents time<br>The vertical axis (y-axis) represents amplitude (the maximum displacement of particles)<br>Even though sound waves are longitudinal, they are shown like transverse waves on the screen for easy understanding:<br>The crests (peaks) represent compressions, where particles are close together (high pressure)<br>The troughs (valleys) represent rarefactions, where particles are far apart (low pressure)<br><br><b>Loudness:</b> Loudness depends on the amplitude of the wave:<br>If the amplitude is large, the sound is loud (like a shout)<br>If the amplitude is small, the sound is soft (like a whisper)<br>Loudness is measured in decibels (dB).<br><br><b>Pitch:</b> Pitch depends on the frequency of the wave:<br>If the waves are closely spaced, the frequency is high → high pitch (like a flute)<br>If the waves are widely spaced, the frequency is low → low pitch (like a drum)"]
+        }
+      ]
+    }
+  ]
+}
